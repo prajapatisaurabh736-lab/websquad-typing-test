@@ -1,0 +1,19 @@
+{
+  "name": "WebSquad Typing Test",
+  "short_name": "WebSquad",
+  "description": "WebSquad Typing Test",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#61d7fb",
+  "theme_color": "#61d7fb",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

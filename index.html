@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#61d7fb" />
+    <meta name="description" content="WebSquad Typing Test" />
+    <title>WebSquad Typing Test</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="WebSquad Typing Test" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">W</div>
+          <div>
+            <p class="eyebrow">WebSquad</p>
+            <h1>Typing Test</h1>
+          </div>
+        </div>
+        <div class="header-actions">
+          <label class="sound-toggle" for="key-sound">
+            <span>Sound</span>
+            <input type="checkbox" id="key-sound" checked aria-label="Key sound" />
+          </label>
+          <button class="icon-button install-app" type="button" hidden aria-label="Install app">
+            <span aria-hidden="true">↓</span>
+            <span class="install-label">Install</span>
+          </button>
+        </div>
+      </header>
+
+      <section class="test-card" aria-label="Typing test">
+        <div class="stats" aria-live="polite">
+          <div class="stat">
+            <span class="stat-label">Time</span>
+            <strong class="t-left">60</strong>
+            <span class="stat-unit">seconds</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Speed</span>
+            <strong class="wpm">0</strong>
+            <span class="stat-unit">WPM</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Characters</span>
+            <strong class="cpm">0</strong>
+            <span class="stat-unit">CPM</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Mistakes</span>
+            <strong class="error">0</strong>
+            <span class="stat-unit">errors</span>
+          </div>
+        </div>
+
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-bar"></div>
+        </div>
+
+        <div class="type_content">
+          <input
+            type="text"
+            id="typeValue"
+            inputmode="text"
+            autocomplete="off"
+            autocapitalize="none"
+            autocorrect="off"
+            spellcheck="false"
+            aria-label="Typing test input"
+          />
+          <p role="textbox" tabindex="0" aria-label="Tap here to start typing">Loading typing text...</p>
+        </div>
+
+        <footer class="test-footer">
+          <p><span class="status-dot"></span><span class="status-text">Ready</span></p>
+          <button class="reset-button" type="button">Try again <span aria-hidden="true">↻</span></button>
+        </footer>
+      </section>
+    </main>
+    <div class="result-overlay" aria-hidden="true">
+      <div class="result-card" role="dialog" aria-modal="true" aria-labelledby="result-title">
+        <h2 id="result-title">Typing Test Result</h2>
+        <div class="result-grid">
+          <div><strong class="result-wpm">0</strong><span>WPM</span></div>
+          <div><strong class="result-cpm">0</strong><span>CPM</span></div>
+          <div><strong class="result-accuracy">100%</strong><span>Accuracy</span></div>
+          <div><strong class="result-errors">0</strong><span>Mistakes</span></div>
+        </div>
+        <button class="result-reset" type="button">Try Again</button>
+      </div>
+    </div>
+    <script src="pera.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

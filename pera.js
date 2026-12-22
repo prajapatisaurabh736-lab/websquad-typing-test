@@ -1,0 +1,12 @@
+const article = [
+    "A quiet morning can set the tone for the entire day. The sun arrives slowly, bringing clear light across the room while a fresh cup of coffee cools beside an open notebook. Small routines create a steady path forward.",
+    "Technology works best when it feels simple and helpful. A clear interface gives people the confidence to learn, explore, and finish their work without unnecessary distractions. Thoughtful details make everyday tasks feel natural.",
+    "The city wakes with the rhythm of buses, bicycles, and footsteps on wet pavement. Shops open their doors and neighbors share quick greetings. Within an hour, the streets become a lively network of plans and possibilities.",
+    "Good ideas often begin as rough sketches. A first draft might seem imperfect, but it creates something to improve. Patient practice, honest feedback, and consistent effort gradually turn a simple concept into a polished result.",
+    "Learning to type quickly is less about rushing and more about developing rhythm. Keep your hands relaxed, use all your fingers, and let accuracy lead the way. Speed will come naturally as familiar patterns become automatic.",
+    "Clouds moved across the mountain valley while hikers followed the marked trail. The higher they climbed, the wider the view became. At the summit, cool wind crossed the rocks and each person paused to enjoy the quiet.",
+    "A well stocked kitchen makes cooking feel easy. Fresh vegetables, warm spices, and a reliable recipe provide the basics for a satisfying meal. Preparation is the secret to turning simple ingredients into something memorable.",
+    "Libraries offer a kind of calm that is increasingly rare. Rows of shelves hold knowledge about every subject, and tables near the windows invite visitors to read, research, and think. Every page offers a doorway to another place.",
+    "Creative work rewards curiosity. Artists study shapes, writers notice phrases, and engineers test possibilities. When people remain open to unexpected connections, ordinary observations can grow into remarkable achievements.",
+    "A dependable team communicates clearly and respects every contribution. Members listen carefully, share progress, and solve problems together. Success becomes more meaningful when everyone has helped shape the final outcome."
+];
